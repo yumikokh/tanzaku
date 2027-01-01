@@ -1,6 +1,6 @@
 # Tanzaku Todo の公開ページ
 
-https://yumikokh.github.io/tanzaku/ で公開しているページです。`main` に入れると、1〜2分で反映されます。
+https://tanzaku.ymkokh.com/ で公開しているページです（GitHub Pages）。`main` に入れると、1〜2分で反映されます。
 
 | ファイル | 内容 |
 |---|---|
@@ -23,4 +23,8 @@ https://yumikokh.github.io/tanzaku/ で公開しているページです。`main
 
 アプリと App Store からリンクしているので、ファイル名は変えないでください。
 
-独自ドメインに移すときのために、ページ同士のリンクはすべて相対パスで書いています。GitHub Pages に独自ドメインを設定すると、今の URL は新しいドメインへ自動で移動します。
+## ドメイン
+
+`CNAME` が独自ドメインの設定です。消すと https://tanzaku.ymkokh.com/ が開けなくなります。DNS は Vercel の `ymkokh.com` にあり、`tanzaku` の CNAME を `yumikokh.github.io` に向けています。
+
+前の URL（https://yumikokh.github.io/tanzaku/ ）は、今の URL へ自動で移動します。ページ同士のリンクは相対パスで書いているので、置き場所を変えても直さなくて済みます。

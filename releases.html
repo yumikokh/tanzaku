@@ -13,6 +13,7 @@
 <body>
   <header class="site">
     <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="36" height="36">Tanzaku Todo</a>
+    <a class="switch" href="en/releases.html" lang="en" hreflang="en">English</a>
     <nav>
       <a href="support.html">サポート</a>
       <a href="releases.html" aria-current="page">リリースノート</a>
@@ -23,301 +24,245 @@
   <main>
 <h1>リリースノート</h1>
 <!--
-  新しいバージョンを出したら、この下のいちばん上に1つ足す:
+  新しいバージョンを出したら、この下のいちばん上に1つ足す（英語の en/releases.html にも）:
 
   <article id="v3.0.0">
   <header><h2>3.0.0</h2><time datetime="2027-01-31">2027.01.31</time></header>
   <div>
-  <h3>✨ 新機能 / New Features</h3>
+  <h3>✨ 新機能</h3>
   <ul>
-  <li>日本語の説明
-  <span lang="en">English description</span></li>
+  <li>説明</li>
   </ul>
   </div>
   </article>
 
-  見出しは「📈 改善 / Improvements」「🐛 バグ修正 / Bug Fixes」も使う
+  見出しは「📈 改善」「🐛 バグ修正」も使う
 -->
 <article id="v2.3.2">
 <header><h2>2.3.2</h2><time datetime="2026-04-24">2026.04.24</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>ホーム画面ウィジェットのチェックボックスをタップしてもタスクが完了にならない問題を修正しました。
-<span lang="en">Fixed an issue where tapping the checkbox on the home screen widget did not mark tasks as complete.</span></li>
-<li>タスク進捗ウィジェットで期限切れの完了タスクが集計から外れていた問題を修正しました。
-<span lang="en">Fixed the task progress widget so that all completed tasks (including overdue ones) are now counted correctly.</span></li>
-<li>まれに発生していた画面遷移時のクラッシュを修正しました（UnmountedRefException）。
-<span lang="en">Fixed a rare crash that occurred during screen transitions.</span></li>
-<li>長いタイトルを入力したときに入力欄が伸びすぎて操作しづらくなる問題を修正しました。入力欄の最大高さを制限し、超過分はスクロールで扱えるようにしました。
-<span lang="en">Fixed an issue where the title input field would grow too large with long text. It now has a max height and scrolls when content overflows.</span></li>
-<li>タスクリスト画面のローディング中・エラー時の表示を改善しました。
-<span lang="en">Improved task list display behavior during loading and error states.</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>ホーム画面ウィジェットのチェックボックスをタップしてもタスクが完了にならない問題を修正しました。</li>
+<li>タスク進捗ウィジェットで期限切れの完了タスクが集計から外れていた問題を修正しました。</li>
+<li>まれに発生していた画面遷移時のクラッシュを修正しました（UnmountedRefException）。</li>
+<li>長いタイトルを入力したときに入力欄が伸びすぎて操作しづらくなる問題を修正しました。入力欄の最大高さを制限し、超過分はスクロールで扱えるようにしました。</li>
+<li>タスクリスト画面のローディング中・エラー時の表示を改善しました。</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>ウィジェットのタップ時のチェック反応が即時になりました。Notion への同期を待たずに UI が反応するので、操作感が向上しました。
-<span lang="en">Widget tap response is now immediate. The UI updates right away without waiting for Notion sync.</span></li>
-<li>プロジェクトアイコンの画像キャッシュを導入し、読み込みエラー時には <code>#</code> を表示するようにしました。
-<span lang="en">Project icons now use image caching and show <code>#</code> as a fallback when loading fails.</span></li></ul>
+<li>ウィジェットのタップ時のチェック反応が即時になりました。Notion への同期を待たずに UI が反応するので、操作感が向上しました。</li>
+<li>プロジェクトアイコンの画像キャッシュを導入し、読み込みエラー時には <code>#</code> を表示するようにしました。</li></ul>
 </div>
 </article>
 
 <article id="v2.3.1">
 <header><h2>2.3.1</h2><time datetime="2025-12-19">2025.12.19</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>通知バーが自動的に消えない問題を修正しました。
-<span lang="en">Fixed an issue where notification bars would not automatically dismiss.</span></li>
-<li>ウィジェットのデータ読み込み時に発生するエラーを修正しました。
-<span lang="en">Fixed errors that occurred when loading widget data.</span></li>
-<li>プロジェクト選択時のキャッシュ処理を改善しました。
-<span lang="en">Improved cache handling when selecting projects.</span></li></ul>
+<li>通知バーが自動的に消えない問題を修正しました。</li>
+<li>ウィジェットのデータ読み込み時に発生するエラーを修正しました。</li>
+<li>プロジェクト選択時のキャッシュ処理を改善しました。</li></ul>
 </div>
 </article>
 
 <article id="v2.3.0">
 <header><h2>2.3.0</h2><time datetime="2025-12-12">2025.12.12</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>タスクやプロジェクトにNotionで設定したアイコンが表示されるようになりました。
-<span lang="en">Tasks and projects now display icons set in Notion.</span></li></ul>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<li>タスクやプロジェクトにNotionで設定したアイコンが表示されるようになりました。</li></ul>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>データベース設定でインプログレスオプション（進行中ステータス）が選択できない問題を修正しました。
-<span lang="en">Fixed an issue where in-progress status options couldn't be selected in database settings.</span></li>
-<li>プラン一覧（サブスクリプション画面）が表示されなくなっていた問題を修正しました。
-<span lang="en">Fixed an issue where the subscription plan list wasn't displayed.</span></li></ul>
+<li>データベース設定でインプログレスオプション（進行中ステータス）が選択できない問題を修正しました。</li>
+<li>プラン一覧（サブスクリプション画面）が表示されなくなっていた問題を修正しました。</li></ul>
 </div>
 </article>
 
 <article id="v2.2.4">
 <header><h2>2.2.4</h2><time datetime="2025-08-10">2025.08.10</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>ドイツ語とフランス語に対応しました！アプリの言語設定から選択できます。
-<span lang="en">Added support for German and French languages! You can select them from the app's language settings.</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>ドイツ語とフランス語に対応しました！アプリの言語設定から選択できます。</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>各言語での日付表示形式を改善しました。それぞれの文化に合わせた自然な表示になりました（例：日本語「3月15日」、韓国語「3월15일」、英語「Mar 15」など）。
-<span lang="en">Improved date display formats for each language to be more culturally appropriate (e.g., Japanese "3月15日", Korean "3월15일", English "Mar 15").</span></li>
-<li>「今日」ページのタイトルが各言語の文化に合わせた形式で表示されるようになりました（例：日本語「3月15日 (金)」、英語「Fri, Mar 15」、スペイン語「vie. 15 mar.」）。
-<span lang="en">The "Today" page title now displays in a culturally appropriate format for each language (e.g., Japanese "3月15日 (金)", English "Fri, Mar 15", Spanish "vie. 15 mar.").</span></li>
-<li>1週間以内の日付は曜日のみ表示するようになりました（例：「月」「Mon」）。
-<span lang="en">Dates within a week now show only the day of the week (e.g., "月", "Mon").</span></li></ul>
+<li>各言語での日付表示形式を改善しました。それぞれの文化に合わせた自然な表示になりました（例：日本語「3月15日」、韓国語「3월15일」、英語「Mar 15」など）。</li>
+<li>「今日」ページのタイトルが各言語の文化に合わせた形式で表示されるようになりました（例：日本語「3月15日 (金)」、英語「Fri, Mar 15」、スペイン語「vie. 15 mar.」）。</li>
+<li>1週間以内の日付は曜日のみ表示するようになりました（例：「月」「Mon」）。</li></ul>
 </div>
 </article>
 
 <article id="v2.2.1">
 <header><h2>2.2.1</h2><time datetime="2025-08-02">2025.08.02</time></header>
 <div>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>設定画面からプロジェクト選択画面へ移動する際の読み込み処理を最適化し、タスクリストの更新時にもプロジェクト情報が同時に最新化されるようになりました。
-<span lang="en">Optimized loading when navigating from settings to project selection, and project information now updates when refreshing task lists.</span></li>
-<li>データベース設定までの工程を最小化する改善を行いました。
-<span lang="en">Minimized the steps required for database configuration.</span></li></ul>
+<li>設定画面からプロジェクト選択画面へ移動する際の読み込み処理を最適化し、タスクリストの更新時にもプロジェクト情報が同時に最新化されるようになりました。</li>
+<li>データベース設定までの工程を最小化する改善を行いました。</li></ul>
 </div>
 </article>
 
 <article id="v2.2.0">
 <header><h2>2.2.0</h2><time datetime="2025-07-28">2025.07.28</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>タスクを長押しして使える項目が増えました！これまでの「Notionで開く」機能の他、「Notionリンクをコピー」「タイトルをコピー」「タスクの複製」が追加されました。
-<span lang="en">More options are now available when long-pressing tasks! In addition to the existing "Open in Notion" feature, we've added "Copy Notion Link", "Copy Title", and "Duplicate Task".</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>タスクを長押しして使える項目が増えました！これまでの「Notionで開く」機能の他、「Notionリンクをコピー」「タイトルをコピー」「タスクの複製」が追加されました。</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>タスクリストやナビゲーションの余白を調整しました。
-<span lang="en">Better spacing for task lists and navigation.</span></li>
-<li>一覧画面のプルで連携されたプロジェクトの内容も最新化できるようにしました。
-<span lang="en">Pull down to refresh linked projects in list view.</span></li></ul>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<li>タスクリストやナビゲーションの余白を調整しました。</li>
+<li>一覧画面のプルで連携されたプロジェクトの内容も最新化できるようにしました。</li></ul>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>タスク完了音がバックグラウンドで再生中のBGMを停止してしまう問題を修正しました。
-<span lang="en">Task completion sounds no longer interrupt your background music.</span></li></ul>
+<li>タスク完了音がバックグラウンドで再生中のBGMを停止してしまう問題を修正しました。</li></ul>
 </div>
 </article>
 
 <article id="v2.1.0">
 <header><h2>2.1.0</h2><time datetime="2025-07-18">2025.07.18</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>タスクにプロジェクト（リレーション）を設定できるようになりました 🎉プロジェクトによるグループ表示もできます。
-<span lang="en">added the ability to link tasks to projects using relations 🎉 You can also view your tasks organized by project.</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>タスクにプロジェクト（リレーション）を設定できるようになりました 🎉プロジェクトによるグループ表示もできます。</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>今日のページのアイコンが今日の日付になりました
-<span lang="en">updated the Today page icon to dynamically show today's date.</span></li></ul>
+<li>今日のページのアイコンが今日の日付になりました</li></ul>
 </div>
 </article>
 
 <article id="v2.0.1">
 <header><h2>2.0.1</h2><time datetime="2025-05-28">2025.05.28</time></header>
 <div>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>UIの微調整を行いました。
-<span lang="en">Made minor UI improvements.</span></li></ul>
+<li>UIの微調整を行いました。</li></ul>
 </div>
 </article>
 
 <article id="v2.0.0">
 <header><h2>2.0.0</h2><time datetime="2025-05-22">2025.05.22</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>大変おまたせしていたiOSウィジェットに対応しました 🎉 ホーム画面やロック画面、スタンバイモードでタスクを確認したり、新しいタスクを素早く追加したりできるようになりました。一部は無料でお使いいただけます。
-<span lang="en">iOS Widgets are now available! 🎉 You can now check tasks, add new tasks quickly from your Home Screen, Lock Screen, or Standby Mode. Some features are available for free.</span></li>
-<li>Notionの優先度セレクトプロパティとの連携に対応しました。データベース設定からご設定ください。
-<span lang="en">Added support for Notion's Priority select property. Please configure it from the database settings.</span></li>
-<li>タスクの並び替えやグループ化に対応しました。（日付ごと、ステータスごとなど）あわせて、完了済タスクの表示切り替えボタンの場所を変更しています。
-<span lang="en">Tasks can now be sorted and grouped (by date, status, etc.). The location of the button to toggle the display of completed tasks has also been changed.</span></li>
-<li>プレミアムプランの提供を開始しました。月額・年額・買い切りプランをご用意しています。今はウィジェットだけですが、今後追加される新機能もお使いいただけるプランです。初期ユーザーのみなさまへの感謝価格になっていますので、よろしければご検討ください！
-<span lang="en">Introducing Premium Plan! Monthly, annual, and lifetime purchase options are available. Currently, it only includes widgets, but this plan will also give you access to new features that will be added in the future. This is our appreciation pricing exclusively for early adopters. We'd be delighted if you'd consider it!</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>大変おまたせしていたiOSウィジェットに対応しました 🎉 ホーム画面やロック画面、スタンバイモードでタスクを確認したり、新しいタスクを素早く追加したりできるようになりました。一部は無料でお使いいただけます。</li>
+<li>Notionの優先度セレクトプロパティとの連携に対応しました。データベース設定からご設定ください。</li>
+<li>タスクの並び替えやグループ化に対応しました。（日付ごと、ステータスごとなど）あわせて、完了済タスクの表示切り替えボタンの場所を変更しています。</li>
+<li>プレミアムプランの提供を開始しました。月額・年額・買い切りプランをご用意しています。今はウィジェットだけですが、今後追加される新機能もお使いいただけるプランです。初期ユーザーのみなさまへの感謝価格になっていますので、よろしければご検討ください！</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>バックグラウンドでのタスク同期処理を改善しました。
-<span lang="en">Improved background task synchronization.</span></li>
-<li>iOS 16のサポートを終了しました。
-<span lang="en">Ended support for iOS 16.</span></li>
-<li>その他、次アップデートに向けたコードの大幅改修やパフォーマンス改善を行いました。
-<span lang="en">In addition, made significant code refactoring and performance improvements for the next update.</span></li></ul>
+<li>バックグラウンドでのタスク同期処理を改善しました。</li>
+<li>iOS 16のサポートを終了しました。</li>
+<li>その他、次アップデートに向けたコードの大幅改修やパフォーマンス改善を行いました。</li></ul>
 </div>
 </article>
 
 <article id="v1.6.0">
 <header><h2>1.6.0</h2><time datetime="2025-03-07">2025.03.07</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>タスク完了時の効果音がつきました！設定画面の「振る舞い」からON/OFFの切り替えができます。
-<span lang="en">Task completion sound has been added! You can toggle it on/off in the Behavior settings.</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>タスク完了時の効果音がつきました！設定画面の「振る舞い」からON/OFFの切り替えができます。</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>タスクがまだないとき、すべて完了したときの画面のデザインをアップデートしました
-<span lang="en">Updated the design of empty state and completion state screens</span></li></ul>
+<li>タスクがまだないとき、すべて完了したときの画面のデザインをアップデートしました</li></ul>
 <figure><img src="images/releases-01.webp" alt="タスクがないときと、すべて完了したときのイラスト" width="390" height="206" loading="lazy"><figcaption>illust by <a href="https://x.com/nn_nn_nn_mm">@nn_nn_nn_mm</a></figcaption></figure>
 <ul>
-<li>今日の画面では、データベース設定で指定したステータスオプションが指定されたタスクのみを表示されるようになりました（インデックスでは完了グループ以外のタスクが全て表示されます）
-<span lang="en">In Today view, only tasks with database-specified status options are displayed (In Index view, all tasks except those in the completion group are displayed)</span></li>
-<li>ライセンスページを追加しました
-<span lang="en">I've added a license page.</span></li></ul>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<li>今日の画面では、データベース設定で指定したステータスオプションが指定されたタスクのみを表示されるようになりました（インデックスでは完了グループ以外のタスクが全て表示されます）</li>
+<li>ライセンスページを追加しました</li></ul>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>細かなバグ修正とパフォーマンスの向上を行いました
-<span lang="en">Fixed minor bugs and improved performance</span></li></ul>
+<li>細かなバグ修正とパフォーマンスの向上を行いました</li></ul>
 </div>
 </article>
 
 <article id="v1.5.2">
 <header><h2>1.5.2</h2><time datetime="2025-03-04">2025.03.04</time></header>
 <div>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>タスク追加時のパフォーマンス改善と軽微なデザイン調整を行いました
-<span lang="en">I have improved performance and made minor design adjustments when adding tasks.</span></li></ul>
+<li>タスク追加時のパフォーマンス改善と軽微なデザイン調整を行いました</li></ul>
 </div>
 </article>
 
 <article id="v1.5.1">
 <header><h2>1.5.1</h2><time datetime="2025-03-03">2025.03.03</time></header>
 <div>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>連続でタスクを追加できる機能を追加しました。設定からオンにすることができます。タスクをたくさん登録したいときに便利です 🔄
-<span lang="en">Added a feature to add tasks consecutively. You can enable it in the settings. This is useful when you want to register many tasks at once 🔄</span></li>
-<li>振動フィードバックに対応しました。
-<span lang="en">Added support for haptic feedback.</span></li>
-<li>通知の表示を改善しました。
-<span lang="en">Improved the display of notifications.</span></li>
-<li>ホーム画面に表示するアプリ名を「Tanzaku Todo」から「Tanzaku」に変更しコンパクトにしました
-<span lang="en">Changed the app name displayed on the home screen from "Tanzaku Todo" to "Tanzaku" for a more compact look</span></li></ul>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<li>連続でタスクを追加できる機能を追加しました。設定からオンにすることができます。タスクをたくさん登録したいときに便利です 🔄</li>
+<li>振動フィードバックに対応しました。</li>
+<li>通知の表示を改善しました。</li>
+<li>ホーム画面に表示するアプリ名を「Tanzaku Todo」から「Tanzaku」に変更しコンパクトにしました</li></ul>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>細かなバグ修正とパフォーマンスの向上を行いました
-<span lang="en">Fixed minor bugs and improved performance</span></li></ul>
+<li>細かなバグ修正とパフォーマンスの向上を行いました</li></ul>
 </div>
 </article>
 
 <article id="v1.5.0">
 <header><h2>1.5.0</h2><time datetime="2025-02-24">2025.02.24</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
 <li>タスクの進行中ステータスの表示・切り替えに対応しました。今集中すべきタスクがより把握しやすくなりました🌟  ステータスプロパティの種類をを「チェックボックス」ではなく、「ステータス」に設定している方向けの機能です
-<span lang="en">Added support for displaying and switching task progress status. Now it's easier to see which tasks to focus on🌟  This feature is for those who have set the status property type to "Status" instead of "Checkbox."</span>
 <figure><img src="images/releases-02.webp" alt="進行中のタスクに星が付いた一覧" width="390" height="207" loading="lazy"></figure></li>
 <li>開始時間と所要時間の設定ができるようになりました。まとめて調整する際はNotionカレンダーが便利ですが、アプリからサクッと編集したいときにご活用ください 🤲
-<span lang="en">You can now set start times and durations for tasks. Notion Calendar is great for bulk adjustments, but this update makes quick edits from the app even easier. 🤲</span>
 <figure><img src="images/releases-03.webp" alt="開始時間と所要時間の設定" width="390" height="472" loading="lazy"></figure></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>タスク編集シートのデザインを整え、使いやすくしました
-<span lang="en">Refined the design of the task editing sheet for better usability.</span></li></ul>
+<li>タスク編集シートのデザインを整え、使いやすくしました</li></ul>
 </div>
 </article>
 
 <article id="v1.4.3">
 <header><h2>1.4.3</h2><time datetime="2025-02-02">2025.02.02</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>バックグラウンド読み込み時におこる不具合を修正しました
-<span lang="en">Fixed an issue occurring during background loading.</span></li></ul>
+<li>バックグラウンド読み込み時におこる不具合を修正しました</li></ul>
 </div>
 </article>
 
 <article id="v1.4.2">
 <header><h2>1.4.2</h2><time datetime="2025-01-29">2025.01.29</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>引き続き、まれにNotionの接続が切れてしまう問題の対応策を追加しました
-<span lang="en">Added measures to address the issue where Notion connections occasionally get disconnected.</span></li></ul>
+<li>引き続き、まれにNotionの接続が切れてしまう問題の対応策を追加しました</li></ul>
 </div>
 </article>
 
 <article id="v1.4.1">
 <header><h2>1.4.1</h2><time datetime="2025-01-24">2025.01.24</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>まれにNotionの接続が切れてしまう問題の対応策を追加しました
-<span lang="en">Added measures to address the issue where Notion connections occasionally get disconnected.</span></li>
-<li>期限に時間を含むタスクの日付を変更できない問題を修正しました
-<span lang="en">Fixed an issue where tasks with deadlines that include a time could not have their dates changed.</span></li></ul>
+<li>まれにNotionの接続が切れてしまう問題の対応策を追加しました</li>
+<li>期限に時間を含むタスクの日付を変更できない問題を修正しました</li></ul>
 </div>
 </article>
 
 <article id="v1.4.0">
 <header><h2>1.4.0</h2><time datetime="2025-01-23">2025.01.23</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
 <li>外観カスタマイズの種類が増えました。いくつか要望をいただいていた「今日の日付」に加え、ナビゲーションのラベルの表示が切り替えられるようになりました。
-<span lang="en">More customization options are now available! Based on your request, in addition to "today's date," you can now toggle the display of navigation labels.</span>
 <figure><img src="images/releases-04.gif" alt="外観の設定画面" width="390" height="845" loading="lazy"></figure></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
-<li>リリースノートを作成しました（このページ）アプリアップデート時に、スナックバーでお知らせします。アプリの成長をお楽しみください 💪
-<span lang="en">We've created release notes (this page)! You'll be notified via snackbar when the app is updated. Enjoy following the app's growth! 💪</span></li>
-<li>細かなデザイン調整を加え、より快適にアプリを楽しんでいただけるようにしました。
-<span lang="en">Minor design adjustments have been made to ensure a smoother and more enjoyable experience with the app.</span></li></ul>
+<li>リリースノートを作成しました（このページ）アプリアップデート時に、スナックバーでお知らせします。アプリの成長をお楽しみください 💪</li>
+<li>細かなデザイン調整を加え、より快適にアプリを楽しんでいただけるようにしました。</li></ul>
 </div>
 </article>
 
 <article id="v1.3.2">
 <header><h2>1.3.2</h2><time datetime="2025-01-18">2025.01.18</time></header>
 <div>
-<h3>📈 改善 / Improvements</h3>
+<h3>📈 改善</h3>
 <ul>
 <li>認証時にテンプレート選択できるようにし、ガイダンスを追加しました。
-<span lang="en">Added guidance and the ability to select a template during authentication.</span>
 <figure><img src="images/releases-05.webp" alt="データベースをまだ持っていない人への案内" width="390" height="464" loading="lazy"></figure></li></ul>
 </div>
 </article>
@@ -325,61 +270,50 @@
 <article id="v1.3.1">
 <header><h2>1.3.1</h2><time datetime="2025-01-16">2025.01.16</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>iPhoneSEでデータベース設定画面がスクロールできるように、また一部発生する表示崩れを修正しました
-<span lang="en">Resolved scrolling issues and display glitches in the database settings screen on iPhone SE.</span></li></ul>
+<li>iPhoneSEでデータベース設定画面がスクロールできるように、また一部発生する表示崩れを修正しました</li></ul>
 </div>
 </article>
 
 <article id="v1.3.0">
 <header><h2>1.3.0</h2><time datetime="2025-01-13">2025.01.13</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
 <li>アプリ起動中に画面がスリープにならないようにする設定を追加しました
-<span lang="en">Added a setting to prevent the screen from sleeping while the app is running.</span>
 <figure><img src="images/releases-06.webp" alt="スリープ防止の設定" width="390" height="174" loading="lazy"></figure></li>
-<li>長押しで該当のNotionページに直接遷移できるようになりました
-<span lang="en">Added long-press functionality to navigate directly to the corresponding Notion page.</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>長押しで該当のNotionページに直接遷移できるようになりました</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>タスクデータベースをまだお持ちでない方向けに、Notionテンプレートを公開しました
-<span lang="en">Published a Notion template for users without a task database.</span></li>
-<li>Indexで100件以上のタスク読み込み（未完了のみ）に対応しました。Todayは上限100件になります（完了済含む）
-<span lang="en">Now supports loading more than 100 tasks in the index view (incomplete tasks only). The Today view is limited to 100 tasks (including completed tasks).</span></li>
-<li>ローディングのインディケーターの種類を増やし、一覧の更新体験を向上させました
-<span lang="en">Enhanced the loading experience by adding more types of indicators during list updates.</span></li>
-<li>完了済タスクも編集できるようにしました
-<span lang="en">Enabled editing of completed tasks.</span></li></ul>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<li>タスクデータベースをまだお持ちでない方向けに、Notionテンプレートを公開しました</li>
+<li>Indexで100件以上のタスク読み込み（未完了のみ）に対応しました。Todayは上限100件になります（完了済含む）</li>
+<li>ローディングのインディケーターの種類を増やし、一覧の更新体験を向上させました</li>
+<li>完了済タスクも編集できるようにしました</li></ul>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>一部日付の表示が崩れている箇所を修正しました
-<span lang="en">Fixed some date display issues.</span></li></ul>
+<li>一部日付の表示が崩れている箇所を修正しました</li></ul>
 </div>
 </article>
 
 <article id="v1.2.0">
 <header><h2>1.2.0</h2><time datetime="2024-12-31">2024.12.31</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
-<li>言語切替に対応しました（英語/日本語）
-<span lang="en">Added support for language switching (English/Japanese).</span></li></ul>
-<h3>📈 改善 / Improvements</h3>
+<li>言語切替に対応しました（英語/日本語）</li></ul>
+<h3>📈 改善</h3>
 <ul>
-<li>バックグラウンドでの残りタスク数のバッジ更新に対応しました
-<span lang="en">Supported badge updates for the remaining task count in the background.</span></li></ul>
+<li>バックグラウンドでの残りタスク数のバッジ更新に対応しました</li></ul>
 </div>
 </article>
 
 <article id="v1.1.0">
 <header><h2>1.1.0</h2><time datetime="2024-12-10">2024.12.10</time></header>
 <div>
-<h3>✨ 新機能 / New Features</h3>
+<h3>✨ 新機能</h3>
 <ul>
 <li>データベース設定画面で、アプリから直接プロパティを作成できるようになりました
-<span lang="en">Enabled property creation directly from the app in the database settings screen.</span>
 <figure><img src="images/releases-07.gif" alt="データベース設定からプロパティを作る操作" width="320" height="398" loading="lazy"></figure></li></ul>
 </div>
 </article>
@@ -387,10 +321,9 @@
 <article id="v1.0.1">
 <header><h2>1.0.1</h2><time datetime="2024-12-03">2024.12.03</time></header>
 <div>
-<h3>🐛 バグ修正 / Bug Fixes</h3>
+<h3>🐛 バグ修正</h3>
 <ul>
-<li>ステータスプロパティのデフォルトオプションが設定されていないときに起こる不具合の修正しました
-<span lang="en">Fixed an issue occurring when the default options for the status property were not set.</span></li></ul>
+<li>ステータスプロパティのデフォルトオプションが設定されていないときに起こる不具合の修正しました</li></ul>
 </div>
 </article>
 
@@ -408,15 +341,6 @@
 <ul>
 <li><a href="https://x.com/yumikokh">yumikokh (@yumikokh) on X</a></li>
 <li><a href="https://note.com/kokh">こふ｜note</a></li></ul>
-</aside>
-</section>
-<section class="intro" lang="en">
-<p><strong>Tanzaku Todo Update Info 📫</strong></p>
-<p>For bug reports/requests, please feel free to contact us through <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIdMsEJVzbWHdxdvNzr_-OUPEVqe3AMOmafCYctaa7hzcQpQ/viewform">this form</a>.</p>
-<aside>
-<p>Follow us on social media for update announcements too!</p>
-<ul>
-<li><a href="https://x.com/yumikokh">yumikokh (@yumikokh) on X</a></li></ul>
 </aside>
 </section>
   </main>

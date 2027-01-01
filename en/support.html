@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanzaku Todo Support</title>
+  <meta name="description" content="FAQ, roadmap, and contact for Tanzaku Todo.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../images/icon.png">
+  <link rel="apple-touch-icon" href="../images/icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="index.html"><img src="../images/icon.png" alt="" width="36" height="36">Tanzaku Todo</a>
+    <a class="switch" href="../support.html" lang="ja" hreflang="ja">日本語</a>
+    <nav>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="releases.html">Release Notes</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+  <main>
+<h1>Support</h1>
+<h2>❓ FAQ</h2>
+<details>
+<summary>What can this app do?</summary>
+<div>
+<ul>
+<li>Connect to your Notion database</li>
+<li>Add, edit, and delete tasks
+<ul>
+<li>Title, date (time and duration), status, priority, and project are supported</li></ul></li>
+<li>Switch between today's tasks (Today) and all incomplete tasks (Index)
+<ul>
+<li>100 tasks are loaded at a time. Tap "Load More" at the bottom of the list to see the rest</li></ul></li>
+<li>Sort and group tasks</li>
+<li>Show or hide completed tasks (Today)</li>
+<li>Home Screen and Lock Screen widgets</li>
+<li>Customize the appearance
+<ul>
+<li>Switch between dark mode and light mode</li>
+<li>Change the font style of the date title shown in Today</li>
+<li>Show or hide the navigation labels</li></ul></li>
+<li>Prevent sleep while the app is running
+<ul>
+<li>Useful when you want to keep your tasks on display, for example on a phone stand</li></ul></li></ul>
+</div>
+</details>
+<details>
+<summary>How do I connect to Notion?</summary>
+<div>
+<p>Follow these steps:</p>
+<ol>
+<li>Open the app and tap "Log in with Notion".</li>
+<li>On the Notion authentication screen, choose the database to use.<br>If you don't have a database yet, choose <span class="mark-blue">the upper button</span>. If you already have one, choose <span class="mark-red">the lower button</span>.
+<figure><img src="../images/support-01.webp" alt="Notion authentication screen. The upper button uses a template provided by the developer, and the lower button selects pages to share" width="386" height="585" loading="lazy"></figure>
+<p>2-1. The screen after choosing <span class="mark-red">the lower button</span></p>
+<figure><img src="../images/support-02.webp" alt="Screen for selecting pages to share" width="390" height="702" loading="lazy"></figure></li>
+<li>Once connected, Database Settings opens. Select the database for your tasks and each property. Status and date are required.
+<figure><img src="../images/support-03-en.webp" alt="Database Settings, where you select the database, status, date, priority, and project" width="390" height="579" loading="lazy"></figure></li>
+<li>Tap "Save" at the top right, and you're all set 🎉</li></ol>
+<p>To change these later, go to Settings &gt; Notion Settings &gt; Change Database Settings.</p>
+</div>
+</details>
+<details>
+<summary>I can't connect the project property</summary>
+<div>
+<p>The project property uses a relation property of your tasks.<br>Adding a relation makes it clear which project each task belongs to. To learn how relations work, see <a href="https://www.notion.com/help/relations-and-rollups">this guide by Notion</a>.</p>
+<p>To show projects in Tanzaku, you need to share the project database with Tanzaku as well as the task database.<br>If "None" is the only option for Project in Database Settings, share them again with these steps.</p>
+<ol>
+<li>Go to Settings &gt; Notion Settings &gt; Disconnect from Notion. Your tasks in Notion will not be deleted.
+<figure><img src="../images/support-04-en.webp" alt="Notion Settings, with Disconnect from Notion and Change Database Settings" width="390" height="624" loading="lazy"></figure></li>
+<li>Log in again, and check ✅ both the task database and the project database on the Notion authentication screen.</li>
+<li>In Database Settings, select the project property and save.</li></ol>
+</div>
+</details>
+<details>
+<summary>How do I use the main screen?</summary>
+<div>
+<p>You can do the following.</p>
+<ul>
+<li><strong>Tap the + button at the bottom right</strong>: add a task</li>
+<li><strong>Pull down the screen</strong>: refresh the list</li>
+<li><strong>Tap the three dots at the top right</strong>: display options (show completed tasks, sort, group)</li>
+<li>Tasks
+<ul>
+<li><strong>Tap</strong>: open the edit sheet</li>
+<li><strong>Tap the checkbox</strong>: complete the task</li>
+<li><strong>Swipe left</strong>: delete (the task moves to the trash in Notion)</li>
+<li><strong>Swipe right</strong>: change the date</li>
+<li><strong>Long press</strong>: open the menu (change the date, duplicate, copy the link or title, open in Notion, delete)</li>
+<li><strong>Tap ☆</strong> (only when the In Progress Option is set): switch between in progress and to-do</li></ul></li></ul>
+</div>
+</details>
+<details>
+<summary>Can I change the database properties in Notion?</summary>
+<div>
+<p>Yes. If you rename a property or an option, the app picks up the change automatically (it can take about 5 minutes).</p>
+<p>You need to set up the database again in these cases.</p>
+<ul>
+<li>You deleted the status or date property used in the app, or changed its type</li>
+<li>You deleted the option set as the To-do Option or the Complete Option</li></ul>
+<p>If you delete the priority or project property, it is removed from the app's settings automatically.</p>
+</div>
+</details>
+<details>
+<summary>The app says "Can't open the database. Tap to set it up again."</summary>
+<div>
+<p>This appears when a property used in the app was deleted in Notion, as described above, or when the database is no longer shared with the app.<br>Tap the message to open Database Settings, and set it up again.</p>
+<p>If you see "Disconnected from Notion. Tap to reconnect.", tap it and log in again.</p>
+</div>
+</details>
+<details>
+<summary>Which devices are supported?</summary>
+<div>
+<p>iPhone with iOS 17.0 or later (the latest version is recommended, and Android support is planned)</p>
+</div>
+</details>
+<details>
+<summary>Where is my data stored?</summary>
+<div>
+<p>Your data is stored in these two places:</p>
+<ul>
+<li>Tasks: your Notion database</li>
+<li>App settings, a copy of the tasks loaded last time, and changes not sent yet: your iPhone</li></ul>
+<p>Nothing is stored on the developer's server. For details, see the <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</details>
+<details>
+<summary>Can I use the app offline?</summary>
+<div>
+<p>Yes. Tasks that have been loaded once can be viewed offline (for 7 days after they were last loaded).<br>You can also add, edit, complete, and delete tasks. Changes are saved on your device and sent in order once you are back online.</p>
+<p>You need to be online to log in and set up the database for the first time.</p>
+</div>
+</details>
+<details>
+<summary>How often are tasks updated?</summary>
+<div>
+<p>While the app is open, the task list is updated every minute. It is also updated when you return to the app. To update it right away, pull down the screen.</p>
+<p>While the app is closed, widgets are updated when iOS decides to (every 15 minutes at the earliest).</p>
+</div>
+</details>
+<h2>🗓️ Roadmap</h2>
+<ul class="plan">
+<li class="done">Widgets</li>
+<li class="done">Tag property</li>
+<li class="done">Sorting and filtering</li>
+<li class="done">Editing periods and times</li>
+<li class="done">Parent projects</li>
+<li>Custom properties</li>
+<li>Custom filters</li>
+<li>Multiple Notion databases</li>
+<li>Adding tasks from Apple Watch</li>
+<li>AI-powered shortcuts</li>
+<li>Toggl Track integration</li>
+<li>Google Calendar integration</li>
+<li>Android support</li></ul>
+<details>
+<summary>Features that are unlikely for now</summary>
+<div>
+<ul>
+<li>Recurring tasks (I personally think routines are better kept separate from tasks)</li></ul>
+</div>
+</details>
+<p>Some of these features may be part of the paid plan.<br>If you like the app, please consider it.</p>
+<h2>⭐ Bug reports and feature requests</h2>
+<p>Please use <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIdMsEJVzbWHdxdvNzr_-OUPEVqe3AMOmafCYctaa7hzcQpQ/viewform">this form</a>.</p>
+<p>I usually reply within 1 to 2 days. (Replies may take longer when I am away.)</p>
+<h2>👩‍💻 Developer</h2>
+<ul>
+<li><a href="https://x.com/yumikokh">yumikokh (@yumikokh) on X</a>
+<ul>
+<li>I post development updates here!</li></ul></li></ul>
+  </main>
+  <footer>© yumikokh</footer>
+</body>
+</html>

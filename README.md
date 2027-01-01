@@ -4,7 +4,8 @@ https://yumikokh.github.io/tanzaku/ で公開しているページです。`main
 
 | ファイル | 内容 |
 |---|---|
-| `index.html` | サポート・よくある質問 |
+| `index.html` | 紹介ページ（LP）を置く場所。今はサポートに移動するだけ |
+| `support.html` | サポート・よくある質問 |
 | `releases.html` | リリースノート |
 | `terms.html` | 利用規約 |
 | `privacy.html` | プライバシーポリシー |

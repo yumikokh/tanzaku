@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanzaku Todo サポート</title>
+  <meta name="description" content="Tanzaku Todo のよくある質問、実装予定、お問い合わせ。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="36" height="36">Tanzaku Todo</a>
+    <nav>
+      <a href="support.html" aria-current="page">サポート</a>
+      <a href="releases.html">リリースノート</a>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </header>
+  <main>
+<h1>サポート</h1>
+<h2>❓ よくある質問</h2>
+<details>
+<summary>このアプリは何ができますか？</summary>
+<div>
+<ul>
+<li>Notionのデータベースと連携</li>
+<li>タスクの追加、編集、削除
+<ul>
+<li>タイトル、日付（時刻、所要時間）、ステータス、優先度、プロジェクトに対応しています</li></ul></li>
+<li>今日のタスク（今日）と、未完了のすべてのタスク（インデックス）の表示切り替え
+<ul>
+<li>一度に読み込むのは100件です。続きは一覧の下の「もっと見る」で読み込めます</li></ul></li>
+<li>並び替え、グループ表示</li>
+<li>完了タスクの表示/非表示切り替え（今日）</li>
+<li>ホーム画面とロック画面のウィジェット</li>
+<li>外観変更
+<ul>
+<li>ダークモード/ライトモードの切り替え</li>
+<li>今日のタスク一覧画面に表示される日付タイトルのフォントスタイルの変更</li>
+<li>一覧画面のナビゲーションラベルの表示切り替え</li></ul></li>
+<li>アプリ起動中のスリープ防止切り替え
+<ul>
+<li>スマホスタンドなどを使って常にスマホでタスク表示させたいときに便利です</li></ul></li></ul>
+</div>
+</details>
+<details>
+<summary>Notionとの連携はどのように行いますか？</summary>
+<div>
+<p>以下の手順で設定します：</p>
+<ol>
+<li>アプリを開き、「Notion でログイン」を選択します。</li>
+<li>Notionの認証画面で、使用するデータベースを選択します。<br>まだご自身のデータベースをお持ちでない方は<span class="mark-blue">上のボタン</span>、お持ちの方は<span class="mark-red">下のボタン</span>を選択してください。
+<figure><img src="images/support-01.webp" alt="Notion の認証画面。上が開発者のテンプレートを使うボタン、下が共有するページを選ぶボタン" width="386" height="585" loading="lazy"></figure>
+<p>2-1. <span class="mark-red">下のボタン</span>を選択したときの画面</p>
+<figure><img src="images/support-02.webp" alt="共有するページを選ぶ画面" width="390" height="702" loading="lazy"></figure></li>
+<li>接続に成功すると、データベース設定が開きます。タスクを管理するデータベースと、各プロパティを選択します。ステータスと日付は必須です。
+<figure><img src="images/support-03.webp" alt="データベース設定の画面。データベース、ステータス、日付、優先度、プロジェクトを選ぶ" width="390" height="579" loading="lazy"></figure></li>
+<li>右上の「保存」をタップしたら連携完了です 🎉</li></ol>
+<p>あとから変更するときは、設定画面 &gt; Notion設定 &gt; データベース設定を変更 を選択します。</p>
+</div>
+</details>
+<details>
+<summary>プロジェクト項目の連携ができません</summary>
+<div>
+<p>プロジェクト項目では、タスクに紐づいたリレーションプロパティを設定できます。<br>リレーションプロパティをタスクに設定することで、各タスクとプロジェクトの相関関係がクリアになります。リレーションについての使い方はReiさんの<a href="https://note.com/rei_wkndcreator/n/nbbdc93eae085">こちらの記事</a>が分かりやすいです。</p>
+<p>Tanzakuでプロジェクトを表示するには、タスクのデータベースだけでなく、プロジェクトのデータベースもTanzakuに共有する必要があります。<br>データベース設定のプロジェクトで「なし」しか選べない場合は、次の手順で共有し直してください。</p>
+<ol>
+<li>設定画面 &gt; Notion設定 &gt; Notionの接続を解除 を選択します。Notionのタスクは消えません。
+<figure><img src="images/support-04.webp" alt="Notion設定の画面。「Notionの接続を解除」と「データベース設定を変更」がある" width="390" height="624" loading="lazy"></figure></li>
+<li>もう一度ログインし、Notionの認証画面でタスクとプロジェクト両方のデータベースにチェック ✅ します。</li>
+<li>データベース設定で、プロジェクトのプロパティを選択して保存します。</li></ol>
+</div>
+</details>
+<details>
+<summary>ホーム画面の操作方法を教えてください</summary>
+<div>
+<p>以下の操作が可能です。</p>
+<ul>
+<li><strong>右下の+ボタンをタップ</strong>： タスクの追加</li>
+<li><strong>画面をプル（下に引っ張る）</strong>：一覧の手動更新</li>
+<li><strong>右上の三点マークをタップ</strong>：表示オプション設定（完了したタスクの表示切替、並び替え、グループ）</li>
+<li>タスク
+<ul>
+<li><strong>タップ</strong>：詳細編集シートの表示</li>
+<li><strong>チェックボックスをタップ</strong>： タスクの完了</li>
+<li><strong>左へスワイプ</strong>：削除（Notionのゴミ箱に移ります）</li>
+<li><strong>右へスワイプ</strong>：日付の変更</li>
+<li><strong>長押し</strong>：メニュー表示（日付の変更、複製、リンク・タイトルのコピー、Notionで開く、削除）</li>
+<li><strong>☆をタップ</strong>（進行中オプションを設定している場合のみ）：進行中↔未完了ステータスの切り替え</li></ul></li></ul>
+</div>
+</details>
+<details>
+<summary>Notion側でデータベースのプロパティは変更できますか？</summary>
+<div>
+<p>はい。プロパティや選択肢の名前を変えても、アプリに自動で反映されます（5分ほどかかることがあります）。</p>
+<p>次の場合は、データベースの再設定が必要です。</p>
+<ul>
+<li>アプリで設定しているステータス、日付のプロパティを削除した、または種類を変えた</li>
+<li>未完了オプション、完了オプションに設定している選択肢を削除した</li></ul>
+<p>優先度、プロジェクトのプロパティを削除した場合は、アプリの設定から自動で外れます。</p>
+</div>
+</details>
+<details>
+<summary>「データベースを開けません。タップして再設定」と表示されました</summary>
+<div>
+<p>上記のように、設定済みのプロパティがNotion側で削除された、もしくはデータベースの共有が外れたときに表示されます。<br>表示をタップするとデータベース設定が開くので、お手数ですが再設定をお願いいたします。</p>
+<p>「Notion との接続が切れています。タップして再接続」と表示された場合は、タップしてもう一度ログインしてください。</p>
+</div>
+</details>
+<details>
+<summary>対応しているデバイスは？</summary>
+<div>
+<p>iOS 17.0以降のiPhoneです（最新バージョン推奨、Android対応予定）</p>
+</div>
+</details>
+<details>
+<summary>データはどこに保存されますか？</summary>
+<div>
+<p>以下の2箇所にデータが保存されます：</p>
+<ul>
+<li>タスク：Notionのデータベース</li>
+<li>アプリの設定、前回読み込んだタスクの控え、まだ送信していない変更：お使いのiPhone</li></ul>
+<p>開発者のサーバーには保存されません。詳しくは<a href="privacy.html#ja">プライバシーポリシー</a>をご覧ください。</p>
+</div>
+</details>
+<details>
+<summary>オフライン時も使用できますか？</summary>
+<div>
+<p>はい。一度読み込んだタスクは、オフラインでも表示できます（最後に読み込んでから7日間）。<br>追加、編集、完了、削除もでき、変更は端末に保存されて、オンラインに戻ってから順に送信されます。</p>
+<p>初回のログインとデータベース設定には、オンライン接続が必要です。</p>
+</div>
+</details>
+<details>
+<summary>タスクの更新頻度はどのくらいですか？</summary>
+<div>
+<p>タスクリストはアプリ起動中、1分ごとに自動更新されます。アプリに戻ったときにも更新されます。即時反映したい場合は、画面をプル（下に引っ張る）して更新することができます。</p>
+<p>アプリを閉じている間のウィジェットは、iOSが決めたタイミングで更新されます（早くて15分おき）。</p>
+</div>
+</details>
+<h2>🗓️ 実装予定</h2>
+<ul class="plan">
+<li class="done">ウィジェット対応</li>
+<li class="done">タグプロパティ対応</li>
+<li class="done">並び替え/フィルタリング機能</li>
+<li class="done">期間、時間の編集</li>
+<li class="done">親プロジェクトの設定</li>
+<li>カスタムプロパティ連携</li>
+<li>カスタムフィルタリング</li>
+<li>複数Notionデータベースとの連携</li>
+<li>Apple Watchから登録</li>
+<li>AI解析ショートカット</li>
+<li>Toggl Track連携</li>
+<li>Google Calendar連携</li>
+<li>Android対応</li></ul>
+<details>
+<summary> 今のところやらなさそうな機能</summary>
+<div>
+<ul>
+<li>タスクの繰り返し機能（個人的にルーティンタスクはタスクと分けて考えた方がいいと考えているため）</li></ul>
+</div>
+</details>
+<p>上記機能は、有料プランも含む場合があります。<br>気に入っていただければぜひご検討ください。</p>
+<h2>⭐ バグ報告、機能要望</h2>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfIdMsEJVzbWHdxdvNzr_-OUPEVqe3AMOmafCYctaa7hzcQpQ/viewform">こちら</a>のフォームよりお願いいたします。</p>
+<p>基本的には、1~2日以内に返答します。（長期不在で回答が遅くなる場合がありますのでご了承ください）</p>
+<h2>👩‍💻 開発者</h2>
+<ul>
+<li><a href="https://x.com/yumikokh">yumikokh (@yumikokh) on X</a>
+<ul>
+<li>開発状況を更新します！</li></ul></li></ul>
+  </main>
+  <footer>© yumikokh</footer>
+</body>
+</html>

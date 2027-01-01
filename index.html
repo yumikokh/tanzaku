@@ -3,164 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tanzaku Todo サポート</title>
-  <meta name="description" content="Tanzaku Todo のよくある質問、実装予定、お問い合わせ。">
+  <title>Tanzaku Todo</title>
+  <!-- 紹介ページができるまでは、サポートを開く -->
+  <meta http-equiv="refresh" content="0; url=support.html">
+  <link rel="canonical" href="https://yumikokh.github.io/tanzaku/support.html">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="images/icon.png">
-  <link rel="apple-touch-icon" href="images/icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site">
-    <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="36" height="36">Tanzaku Todo</a>
-    <nav>
-      <a href="index.html" aria-current="page">サポート</a>
-      <a href="releases.html">リリースノート</a>
-      <a href="terms.html">利用規約</a>
-      <a href="privacy.html">プライバシーポリシー</a>
-    </nav>
-  </header>
   <main>
-<h1>サポート</h1>
-<h2>❓ よくある質問</h2>
-<details>
-<summary>このアプリは何ができますか？</summary>
-<div>
-<ul>
-<li>Notionのデータベースと連携</li>
-<li>タスクの追加、編集、削除
-<ul>
-<li>タイトル、期限日、ステータスのみ対応しています（2024/11/28)</li></ul></li>
-<li>今日のタスクと全てのタスクの表示切り替え
-<ul>
-<li>各ページ、ステータスにかかわらず読み込みの上限は100ページです（2024/11/28)</li></ul></li>
-<li>完了タスクの表示/非表示切り替え</li>
-<li>外観変更
-<ul>
-<li>ダークモード/ライトモードの切り替え</li>
-<li>今日のタスク一覧画面に表示される日付タイトルのフォントスタイルの変更</li>
-<li>一覧画面のナビゲーションラベルの表示切り替え</li></ul></li>
-<li>アプリ起動中のスリープ防止切り替え
-<ul>
-<li>スマホスタンドなどを使って常にスマホでタスク表示させたいときに便利です</li></ul></li></ul>
-</div>
-</details>
-<details>
-<summary>Notionとの連携はどのように行いますか？</summary>
-<div>
-<p>以下の手順で設定します：</p>
-<ol>
-<li>設定画面 &gt; Notion設定 &gt; Notionに接続 を選択します。</li>
-<li>認証画面に遷移し、データベース設定画面で使用するデータベースを選択します。<br>まだご自身のデータベースをお持ちでない方は<span class="mark-blue">上のボタン</span>、お持ちの方は<span class="mark-red">下のボタン</span>を選択してください。
-<figure><img src="images/support-01.webp" alt="Notion の認証画面。上が開発者のテンプレートを使うボタン、下が共有するページを選ぶボタン" width="386" height="585" loading="lazy"></figure>
-<p>2-1. <span class="mark-red">下のボタン</span>を選択したときの画面</p>
-<figure><img src="images/support-02.webp" alt="共有するページを選ぶ画面" width="390" height="702" loading="lazy"></figure></li>
-<li>接続に成功したら、「データベース設定を変更」ボタンが表示されるので、データベース設定に進みます。
-<figure><img src="images/support-03.webp" alt="接続後の Notion設定。「データベース設定を変更」ボタンが表示される" width="386" height="373" loading="lazy"></figure></li>
-<li>各プロパティ（ステータス、日付は必須）を設定します。</li>
-<li>保存したら連携完了です 🎉</li></ol>
-</div>
-</details>
-<details>
-<summary>プロジェクト項目の連携ができません</summary>
-<div>
-<p>プロジェクト項目では、タスクに紐づいたリレーションプロパティを設定できます。<br>リレーションプロパティをタスクに設定することで、各タスクとプロジェクトの相関関係がクリアになります。リレーションについての使い方はReiさんの<a href="https://note.com/rei_wkndcreator/n/nbbdc93eae085">こちらの記事</a>が分かりやすいです。</p>
-<p>Tanzakuでプロジェクトを表示するには、プロジェクトのデータベースもTanzakuとの接続設定が必要です。<br>下記のように選択肢が表示されない場合は、↑「Notionとの連携はどのように行いますか？」と同じ方法で、プロジェクトのデータベースも連携対象としてチェック ✅ してください。</p>
-<figure><img src="images/support-04.webp" alt="プロジェクトの選択肢が表示されないときの画面" width="390" height="151" loading="lazy"></figure>
-</div>
-</details>
-<details>
-<summary>ホーム画面の操作方法を教えてください</summary>
-<div>
-<p>以下の操作が可能です。</p>
-<ul>
-<li><strong>右下の+ボタンをタップ</strong>： タスクの追加</li>
-<li><strong>画面をプル（下に引っ張る）</strong>：一覧の手動更新</li>
-<li><strong>右上の三点マークをタップ</strong>：表示オプション設定（完了したタスクの表示切替、並び替え、グループ表示）</li>
-<li>タスク
-<ul>
-<li><strong>タップ</strong>：詳細編集シートの表示</li>
-<li><strong>チェックボックスをタップ</strong>： タスクの完了</li>
-<li><strong>左へスワイプ</strong>：削除</li>
-<li><strong>右へスワイプ</strong>：期限日の変更</li>
-<li><strong>長押し</strong>：詳細メニュー表示（Notionページへ遷移、複製、リンク・タイトルのコピー）</li>
-<li>☆をタップ（進行中ステータスを設定している場合のみ）：進行中↔未完了ステータスの切り替え</li></ul></li></ul>
-</div>
-</details>
-<details>
-<summary>Notion側でデータベースのプロパティは変更できますか？</summary>
-<div>
-<p>アプリで設定しているプロパティ（ステータス、日付プロパティ）<strong>以外</strong>はご自由に編集いただけます。<br><del>設定済みのプロパティの名前、種類を変えてしまうとアプリ上で読み込めなくなってしまうため、初回と同じ手順でデータベースの再設定が必要です。</del></p>
-<p>エラーにならないように修正いたしました。最新のプロパティが反映されない場合は、タスク一覧画面でプル（下にひっぱる）してリフレッシュするか、データベースの再設定をお試しください。</p>
-</div>
-</details>
-<details>
-<summary>ホーム画面で、突然データベースの再設定を求められました。</summary>
-<div>
-<p>上記にある設定済みのプロパティ情報がNotion側で変更された、もしくは何かしらの原因で読み込みに失敗した場合にデータベース設定が初期化されます。<br>下記のように「Notionに接続されています」という表示であればそのままデータベースを設定いただけますので、お手数ですが再設定をお願いいたします。</p>
-<figure><img src="images/support-05.webp" alt="「Notionに接続されています」と表示された Notion設定" width="387" height="359" loading="lazy"></figure>
-</div>
-</details>
-<details>
-<summary>対応しているデバイスは？</summary>
-<div>
-<p>iOS 17.4~（最新バージョン推奨）です（Android対応予定）</p>
-</div>
-</details>
-<details>
-<summary>データはどこに保存されますか？</summary>
-<div>
-<p>以下の2箇所にデータが保存されます：</p>
-<ul>
-<li>タスクデータ：Notionのデータベース</li>
-<li>アプリの設定：端末のSharedPreferences</li></ul>
-</div>
-</details>
-<details>
-<summary>オフライン時も使用できますか？</summary>
-<div>
-<p>いいえ、現状オンライン接続が必要です。</p>
-</div>
-</details>
-<details>
-<summary>タスクの更新頻度はどのくらいですか？</summary>
-<div>
-<p>タスクリストはアプリ起動中、30秒ごとに自動更新されます。即時反映したい場合は、画面をプル（下に引っ張る）して更新することができます。</p>
-</div>
-</details>
-<h2>🗓️ 実装予定</h2>
-<ul class="plan">
-<li class="done">ウィジェット対応</li>
-<li class="done">タグプロパティ対応</li>
-<li class="done">並び替え/フィルタリング機能</li>
-<li class="done">期間、時間の編集</li>
-<li class="done">親プロジェクトの設定</li>
-<li>カスタムプロパティ連携</li>
-<li>カスタムフィルタリング</li>
-<li>複数Notionデータベースとの連携</li>
-<li>Apple Watchから登録</li>
-<li>AI解析ショートカット</li>
-<li>Toggl Track連携</li>
-<li>Google Calendar連携</li>
-<li>Android対応</li></ul>
-<details>
-<summary> 今のところやらなさそうな機能</summary>
-<div>
-<ul>
-<li>タスクの繰り返し機能（個人的にルーティンタスクはタスクと分けて考えた方がいいと考えているため）</li></ul>
-</div>
-</details>
-<p>上記機能は、有料プランも含む場合があります。<br>気に入っていただければぜひご検討ください。</p>
-<h2>⭐ バグ報告、機能要望</h2>
-<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfIdMsEJVzbWHdxdvNzr_-OUPEVqe3AMOmafCYctaa7hzcQpQ/viewform">こちら</a>のフォームよりお願いいたします。</p>
-<p>基本的には、1~2日以内に返答します。（長期不在で回答が遅くなる場合がありますのでご了承ください）</p>
-<h2>👩‍💻 開発者</h2>
-<ul>
-<li><a href="https://x.com/yumikokh">yumikokh (@yumikokh) on X</a>
-<ul>
-<li>開発状況を更新します！</li></ul></li>
-<li><a href="https://bento.me/yumikokh">yumikokh</a></li></ul>
+    <p><a href="support.html">Tanzaku Todo サポート</a></p>
   </main>
-  <footer>© yumikokh</footer>
 </body>
 </html>
